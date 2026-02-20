@@ -7,7 +7,7 @@ import Image from "next/image";
 export default function Page() {
   return (
     <main className="flex flex-col min-h-screen p-6">
-      <div className="flex items-end h-20 p-4 bg-gradient-to-r from-black via-darkBlue to-brown bg-[length:200%_200%] animate-gradient-x h-64 w-full rounded-lg shrink-0 md:h-52">
+      <div className="flex items-end h-20 p-4 bg-blue-600 h-64 w-full rounded-lg shrink-0 md:h-52">
          <AcmeLogo className="w-full"/> 
       </div>
       <div className="flex flex-col gap-4 mt-4 grow md:flex-row">
@@ -21,7 +21,7 @@ export default function Page() {
           </p>
           <Link
             href="/login"
-            className="flex items-center self-start gap-5 px-6 py-3 text-sm font-medium text-white transition-colors bg-gradient-to-r from-black  via-darkBlue to-brown bg-[length:200%_200%] animate-gradient-x rounded-lg hover:bg-blue-400 md:text-base"
+            className="flex items-center self-start gap-5 px-6 py-3 text-sm font-medium text-white transition-colors bg-blue-600 hover:bg-blue-700 rounded-lg md:text-base"
           >
             <span>Log in</span>
           </Link>
